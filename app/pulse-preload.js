@@ -1,7 +1,7 @@
 const { contextBridge, ipcRenderer } = require("electron");
 contextBridge.exposeInMainWorld("readPulse", (fn) =>
-  ipcRenderer.on("jiwa:pulse", (_, event) => fn(event)),
+  ipcRenderer.on("jarvis:pulse", (_, event) => fn(event)),
 );
 contextBridge.exposeInMainWorld("readChime", (fn) =>
-  ipcRenderer.on("jiwa:chime", (_, kind) => fn(kind)),
+  ipcRenderer.on("jarvis:chime", (_, kind) => fn(kind)),
 );

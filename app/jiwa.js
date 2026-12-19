@@ -255,7 +255,7 @@ function start(adapter) {
     title: "Jarvis",
     icon: path.join(__dirname, "../assets/jarvis.png"),
     webPreferences: {
-      preload: path.join(__dirname, "jarvis-preload.js"),
+      preload: path.join(__dirname, "jiwa-preload.js"),
       sandbox: true,
       contextIsolation: true,
       nodeIntegration: false,

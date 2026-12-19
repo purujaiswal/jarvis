@@ -15,7 +15,7 @@ app
       width: 920,
       height: 600,
       webPreferences: {
-        preload: path.resolve("app/jarvis-preload.js"),
+        preload: path.resolve("app/jiwa-preload.js"),
         sandbox: true,
         contextIsolation: true,
       },
